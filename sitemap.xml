@@ -91,6 +91,18 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://bartonstreecare.com/locations/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bartonstreecare.com/locations/annapolis/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://bartonstreecare.com/leave-a-review/</loc>
     <lastmod>2026-06-27</lastmod>
     <changefreq>yearly</changefreq>

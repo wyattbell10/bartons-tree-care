@@ -1015,6 +1015,35 @@
         color: var(--cr200);
         letter-spacing: .04em;
     }
+    .area-tag-linked {
+        background: rgba(106,184,135,.13);
+        border-color: rgba(106,184,135,.5);
+        cursor: pointer;
+        text-decoration: none;
+        display: inline-block;
+        transition: background var(--ease), border-color var(--ease);
+    }
+    .area-tag-linked:hover {
+        background: rgba(106,184,135,.24);
+        border-color: rgba(106,184,135,.85);
+    }
+    .area-tag-linked:focus-visible {
+        outline: 2px solid var(--g300);
+        outline-offset: 3px;
+    }
+    .area-explore-link {
+        display: inline-block;
+        margin-top: 24px;
+        font-size: .84rem;
+        font-weight: 600;
+        color: rgba(255,255,255,.48);
+        letter-spacing: .07em;
+        text-transform: uppercase;
+        text-decoration: none;
+        transition: color var(--ease);
+    }
+    .area-explore-link:hover { color: var(--g300); }
+    .area-explore-link:focus-visible { outline: 2px solid var(--g300); outline-offset: 3px; }
 
     /* ============================================================
        LOCAL SERVICE AREA CONTEXT
@@ -2307,7 +2336,7 @@
         <div class="area-tags" role="list" aria-label="Service locations">
             <span class="area-tag" role="listitem">Maryland</span>
             <span class="area-tag" role="listitem">Crofton, MD</span>
-            <span class="area-tag" role="listitem">Annapolis, MD</span>
+            <a class="area-tag area-tag-linked" href="/locations/annapolis/" role="listitem">Annapolis, MD</a>
             <span class="area-tag" role="listitem">Severna Park, MD</span>
             <span class="area-tag" role="listitem">Arnold, MD</span>
             <span class="area-tag" role="listitem">Edgewater, MD</span>
@@ -2330,6 +2359,9 @@
             <span class="area-tag" role="listitem">Anne Arundel County, MD</span>
             <span class="area-tag" role="listitem">Prince George's County, MD</span>
             <span class="area-tag" role="listitem">Surrounding Communities</span>
+        </div>
+        <div style="text-align:center;">
+            <a href="/locations/" class="area-explore-link">Explore Our Service Areas &rsaquo;</a>
         </div>
     </div>
 </section>
@@ -2574,7 +2606,7 @@
                     <li><a href="#contact">Request a Quote</a></li>
                     <li><a href="tel:+14107100164">Call Now</a></li>
                     <li><a href="https://www.facebook.com/bartonstree" target="_blank" rel="noopener noreferrer">Facebook</a></li>
-                    <li><a href="#service-area">Service Areas</a></li>
+                    <li><a href="/locations/">Service Areas</a></li>
                     <li><a href="/leave-a-review/">Leave a Review</a></li>
                     <li><a href="/privacy-policy/">Privacy Policy</a></li>
                 </ul>
