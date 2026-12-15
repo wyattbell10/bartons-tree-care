@@ -146,7 +146,7 @@
     /* LOCATION CARDS */
     .location-cards {
         display: grid;
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(3, 1fr);
         gap: 32px;
         margin-top: 16px;
     }
@@ -245,6 +245,7 @@
     /* RESPONSIVE */
     @media (max-width: 1024px) {
         .footer-grid { grid-template-columns: 1fr 1fr; gap: 36px; }
+        .location-cards { grid-template-columns: repeat(2, 1fr); }
     }
     @media (max-width: 768px) {
         .section { padding: 64px 0; }
@@ -376,6 +377,20 @@
                 <p>Explore our Annapolis tree care services, documented local projects, and experience navigating municipal tree removal requirements. Our Annapolis work includes residential hazardous tree removal and commercial vegetation clearing in downtown Annapolis.</p>
                 <a class="location-card-link" href="/locations/annapolis/">
                     Annapolis Tree Service
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                </a>
+            </div>
+
+            <!-- Severna Park -->
+            <div class="location-card">
+                <div class="location-card-badge">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                    Anne Arundel County, MD
+                </div>
+                <h2>Severna Park, Maryland</h2>
+                <p>Professional tree care for Severna Park's established neighborhoods and waterfront properties, with experience in mature oak preservation, specialized tree removal and Critical Area permitting.</p>
+                <a class="location-card-link" href="/locations/severna-park/">
+                    Severna Park Tree Service
                     <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
                 </a>
             </div>
